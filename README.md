@@ -22,6 +22,14 @@ I enjoy working close to the hardware, where software decisions have real-world 
 
 [**pulse32-ros**](https://github.com/safeapric0t/pulse32-ros). An exploration of connecting an ESP32-S3 robot controller to ROS 2. The architecture separates low-level motor control and safety on the microcontroller from higher-level visualization, telemetry and autonomy on a computer. It is currently in the planning stage.
 
+## FRC & Competition Robotics
+
+I'm part of the software teams at FRC Team 6038 — İtobot and FRC Team 11818 — PERPA Larus. My work focuses on developing the software that brings competition robots to life.
+
+I work on swerve drivetrain control, robot movement systems and computer vision. I also develop drivetrain software, build tools and software projects for the teams, and work on integrating different robot subsystems into a reliable control architecture.
+
+For me, FRC is more than writing robot code. It involves understanding the robot as a complete system, from its hardware and control architecture to autonomous behavior and real-world performance.
+
 ## Robotics & Control
 
 Competition robotics is where many of my interests come together. I work across electronics, firmware, drivetrain control, sensors and autonomous behavior.
